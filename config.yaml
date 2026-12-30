@@ -39,7 +39,7 @@ params:
       src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-MML-AM_CHTML">
     </script>
 
-  description: Causation; Dynamics; Complexity; Physics; GIScience; 
+  description: Causation; Dynamics; Complexity; Spatiotemporal; GIScience; 
   footer: SpatLyu
   metaKeywords:
     - blog
